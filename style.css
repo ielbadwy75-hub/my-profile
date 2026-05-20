@@ -1,0 +1,577 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    outline: none;
+    border: none;
+    box-sizing: border-box;
+
+    text-decoration: none;
+    list-style: none;
+
+    position: relative;
+}
+
+body{
+    background-color: black;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+   
+}
+/* nav bar */
+header{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 60px;
+    position: fixed;
+    width: 90%;
+    z-index: 2;
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    margin: 15px auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px 2px brown;
+}
+
+h1{
+    color: rgba(255, 255, 255, 0.699);
+}
+
+span{
+    color: brown;
+}
+
+.nav-links ul{
+    display: flex;
+    gap: 40px;
+    
+}
+.nav-links{
+   display: flex;
+   align-items: center;
+  
+}
+a{
+    color: rgba(255, 255, 255, 0.699);
+}
+
+a:hover{
+    color: brown;
+    cursor: pointer;
+    transition: all;
+    transition-duration: 0.5s;
+}
+   
+
+i{
+    color: brown;
+    font-size: 1.5rem;
+}
+
+/* home */
+
+.section-1{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    align-items: center;
+    padding-top: 100px;
+    height: 80vh;
+    margin-left: 70px;
+}
+.data{
+    color: aliceblue;
+    
+}
+
+.My-photo img{
+   
+   
+}
+
+h2{
+    font-size: 3rem;
+    color: rgb(146, 124, 53);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.p1{
+     color: rgb(146, 124, 53);
+     margin-bottom: 20px;
+     margin-top: 10px;
+}
+
+.p2{
+    color: antiquewhite;
+}
+
+/* About me */
+
+.space{
+    width: 100%;
+    height: 1px;
+    background-color: brown;
+    margin-top: 70px;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    height: 400px;
+    margin-top: 70px;
+    
+    
+    
+}
+
+::selection{
+    background-color: rgba(165, 42, 42, 0.432);
+    color: rgb(155, 95, 95);
+}
+
+.for-me {
+    width: 40%;
+    height: 25%;
+    color: #faebd7 ;
+    margin-bottom: 70px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.My-photo1 img{
+    width: 100px;
+    height: 500px;
+  
+}
+
+.space{
+    width: 70%;
+    height: 3px;
+    background: linear-gradient(90deg , transparent , brown, transparent);
+    margin: 70px auto;
+}
+
+.for-address{
+    margin-bottom: 20px;
+    
+}
+
+h3 {
+    font-size: xx-large;
+    color: rgb(146, 124, 53);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.me-card{
+   display: flex;
+   gap: 20px;
+   
+}
+
+.bord{
+    border: 1px solid brown;
+    width: 45px;
+    padding: 10px;
+    margin-top: 10px;
+    color:antiquewhite;
+    text-align: center;
+}
+.exprense{
+    font-size: x-large;
+    color:  rgb(146, 124, 53);
+}
+
+/*this part my skils*/
+
+.skils {
+   
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-align: center;
+    padding-bottom: 100px;
+    overflow: hidden;
+    width: 80%;
+}
+   
+.str{
+  
+    text-align: center;
+    padding: 100px;
+    font-size: xx-large;
+    color:  rgb(146, 124, 53);
+}
+.i1 i{
+   border-radius: 10px;
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: xx-large;
+    text-align: center;
+    font-size: 5rem;
+}
+
+.p3{
+    color: #faebd7;
+    margin-top: 10px ;
+}
+.span1{
+    border-bottom: 3px solid red;
+}
+.i1{
+    background-color: transparent;
+}
+.section-3{
+    color: #faebd7;
+}
+
+.h2-discribe{
+    color:rgb(146, 124, 53) ;
+}
+
+.p-discribe{
+    color: #faebd7;
+    font-size: x-large;
+    margin-bottom: 50px;
+    
+}
+.discribe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 50px;
+}
+.pic img{
+    width: 100%;
+    height: 220px;
+    padding: 5px;
+    border-radius: 15px;
+    text-align: center;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0px 0px;
+  
+   
+}
+.card1{
+    background-color: rgb(20, 20, 20);
+    border-radius: 10px;
+    width: 25%;
+    
+}
+.card1:hover{
+   
+    transition: all;
+    transform: scale(0.9);
+    transition-duration: 0.5s;
+    border: 1px solid brown;
+}
+.discribe-card{
+    padding-left: 15px;
+}
+.p8{
+    border-left: 4px solid brown;
+    padding-left:5px ;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+button{
+    margin: 10px 0px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: 2px solid brown;
+    background-color: transparent;
+    color: #faebd7;
+    display: flex;
+    gap: 5px;
+    font-size: large;
+}
+.icon1 i{
+    color: #faebd7;
+
+}
+
+button:hover{
+     border: 2px solid white;
+     background-color: #faebd75b;
+}
+.section-4{
+     display: flex;
+    justify-content: space-between;
+
+}
+iframe{
+    width: 600px;
+    height: 400px;
+    margin-right: 100px;
+    margin-bottom: 70px;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    gap: 15px;
+   
+    margin-left: 50px;
+ }
+.inp{
+    box-shadow: 2px 2px 10px white;
+    padding: 10px;
+    background-color: #ffffff;
+ }
+.span5{
+     color:rgb(146, 124, 53) ;
+    border-bottom: 3px solid red;
+}
+  .inp1{
+    box-shadow: 2px 2px 10px white;
+    padding: 40px 10px;
+     background-color: #fafafa;
+    
+ }
+
+ .str{
+    margin: 20px;
+
+ }
+
+ .btn3 button{
+    padding:  10px 25px;
+    margin-top: 10px;
+    background-color:#007bff;;
+    border: 1px solid #007bff;;
+    color: rgb(255, 255, 255);
+    margin-bottom: 50px;
+    
+    
+ }
+ .btn3 :hover{
+    color: #007bff;
+    background-color: transparent;
+    transition: all;
+    transform: scale(0.9);
+    transition-duration: 0.5s;
+    
+
+ }
+ .btn-4:hover{
+     background-color: transparent;
+    transition: all;
+    transform: scale(0.9);
+    transition-duration: 0.5s;
+
+ }
+ footer{
+    background-color:rgb(2, 2, 12);
+    text-align: center;
+    padding: 25px;
+    color: white;
+   
+ }
+ .icon2 i{
+    color: #ffffff;
+ }
+ .skils{
+    color:rgb(146, 124, 53) ;
+    font-size: 2rem;
+    animation-name: name;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    transition: all;
+  width: 100%;
+}
+
+.My-photo img{
+    border-radius: 50%;
+    width: 300px;
+    height: 290px;
+    border: 2px solid brown;
+    padding: 2px;
+    box-shadow: 0px 0px 5px 2px brown;
+}
+
+.My-photo1 img{
+    width: 400px;
+   
+}
+.skils:hover{
+    animation-play-state: paused;
+
+
+}
+@keyframes name{
+    0%{
+        transform: translate(0px,0px);
+    }
+    100%{
+       transform: translate(-600px,0px);
+    }
+}
+
+/* =========================================
+   شاشات التابلت (أقل من 1024 بكسل)
+========================================= */
+@media (max-width: 1024px) {
+  /* تعديل قسم المشاريع ليعرض كارتين في الصف بدلاً من 3 أو 4 */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  /* تقليل الهوامش في الأقسام الرئيسية */
+  .section-1, main#abouut, .section-4 {
+    padding: 30px 20px;
+  }
+
+  /* تصغير خريطة جوجل لتناسب الشاشة */
+  section-4 iframe {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   شاشات الهواتف المحمولة (أقل من 768 بكسل)
+========================================= */
+@media (max-width: 768px) {
+  /* --- الهيدر والقائمة --- */
+  header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  .nav-links ul {
+   
+    display: none;
+  }
+  .data{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 10px;
+  }
+ 
+  .sool{
+    display: flex;
+    gap: 10px;
+  }
+  .sool a i{
+    font-size: 2rem;
+  }
+
+  /* --- القسم الأول (الرئيسي) --- */
+  .section-1 {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center; /* لجعل الصورة أعلى النص أو العكس */
+    text-align: center;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .My-photo img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  /* --- قسم من أنا (About Me) --- */
+  main#abouut {
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .My-photo1 img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+  }
+
+  /* ترتيب الإحصائيات (الخبرة، الوقت، المشاريع) */
+  .me-card {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .bord{
+    box-shadow: 0 0 5px brown;
+  }
+  /* --- قسم المهارات --- */
+  .skils {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    animation: none;
+    align-items: center;
+
+    
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card1 {
+    width: 100%;
+  }
+
+  /* --- قسم التواصل (Contact Us) --- */
+  .section-4 {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+  }
+  .section-4 .icon2{
+    
+  }
+
+  .inputs {
+    width: 100%;
+  }
+
+  .inputs input, .inputs button {
+    width: 100%; /* جعل حقول الإدخال والزر تملأ الشاشة */
+    box-sizing: border-box;
+  }
+
+  iframe {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    left: 70px; /* تقليل طول الخريطة */
+  }
+
+  /* --- الفوتر --- */
+  footer {
+    text-align: center;
+    padding: 10px;
+  }
+}
